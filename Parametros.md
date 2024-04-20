@@ -238,4 +238,117 @@ Fator de aprendizagem social (z):
 Clones (C):
 > Quantidade de indivíduos clones gerados a partir de um original.
 
+### `-e`
+> ACO
+
+Taxa de evaporação dos feromônios no algoritmo Ant Colony Optimization (ACO).
+
+Esta taxa determina a rapidez com que os feromônios deixam de influenciar a seleção de caminhos pelas formigas. Um valor baixo indica uma evaporação lenta, enquanto um valor alto indica uma evaporação rápida dos feromônios.
+
+
+######    Exemplo:
+-e <Valor da taxa de evaporação [0,1] >
+
+Exemplo de execução:
+```
+./evol -p 100 -g 25 -K 1 -k 5 -e 0.3
+```
+
+***
+
+### `-n`
+> ACO
+
+Este parâmetro é aplicado no algoritmo Ant Colony Optimization (ACO). 
+
+Ele define o número de candidatos gerados para cada formiga durante a construção de uma nova solução. 
+
+##### Exemplo: 
+-n <Número de candidatos> 
+
+Exemplo de execução:
+```
+./evol -p 100 -g 25 -K 1 -k 5 -n 20
+```
+
+***
+
+
+### `-Q`
+>PROP
+
+proporção do algoritmo PSO (Particle Swarm Optimization) no conjunto de ilhas.
+
+O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo PSO.
+
+Exemplo de execução:
+```md
+./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
+```
+
+***
+
+
+### `-L`
+>PROP
+
+proporção do algoritmo CLONALG no conjunto de ilhas.
+
+O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo CLONALG.
+
+Exemplo de execução:
+```md
+./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
+```
+
+***
+
+
+### `-O`
+> PROP
+
+proporção do algoritmo ACO no conjunto de ilhas.
+
+O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo ACO.
+
+Exemplo de execução:
+```md
+./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
+```
+***
+
+### `-G`
+> PROP
+
+proporção do algoritmo GA no conjunto de ilhas.
+
+O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo GA. 
+
+Exemplo de execução:
+```md
+./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
+```
+***
+
+
+### `-D` 
+> PROP
+
+proporção do algoritmo DE (Differential Evolution) no conjunto de ilhas. 
+
+O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo DE. 
+
+Exemplo de execução:
+```md 
+./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
+```
+***
+
+### `-P`   
+>ACO
+
+Probabilidade de explorar novas soluções durante a geração de candidatos.
+
+Valor padrão: 0.25, sendo para 0 (nenhuma exploração) e 1 (ignora a trilha de feromônio).
+
 * 
