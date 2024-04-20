@@ -58,6 +58,77 @@ Exemplo de execução:
 
 ***
 
+### `-Q`
+> PROP
+
+proporção do algoritmo PSO (Particle Swarm Optimization) no conjunto de ilhas.
+
+O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo PSO.
+
+Exemplo de execução:
+```md
+./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
+```
+
+***
+
+### `-G`
+> PROP
+
+proporção do algoritmo GA no conjunto de ilhas.
+
+O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo GA. 
+
+Exemplo de execução:
+```md
+./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
+```
+
+***
+
+### `-D` 
+> PROP
+
+proporção do algoritmo DE (Differential Evolution) no conjunto de ilhas. 
+
+O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo DE. 
+
+Exemplo de execução:
+```md 
+./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
+```
+
+***
+
+### `-O`
+> PROP
+
+proporção do algoritmo ACO no conjunto de ilhas.
+
+O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo ACO.
+
+Exemplo de execução:
+```md
+./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
+```
+
+***
+
+### `-L`
+>PROP
+
+proporção do algoritmo CLONALG no conjunto de ilhas.
+
+O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo CLONALG.
+
+Exemplo de execução:
+```md
+./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
+```
+
+***
+
+
 ### `-f`
 > ACO | DE | CLONAL | GA | PSO
 
@@ -274,75 +345,16 @@ Exemplo de execução:
 ***
 
 
-### `-Q`
->PROP
-
-proporção do algoritmo PSO (Particle Swarm Optimization) no conjunto de ilhas.
-
-O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo PSO.
-
-Exemplo de execução:
-```md
-./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
-```
-
-***
 
 
-### `-L`
->PROP
-
-proporção do algoritmo CLONALG no conjunto de ilhas.
-
-O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo CLONALG.
-
-Exemplo de execução:
-```md
-./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
-```
-
-***
 
 
-### `-O`
-> PROP
-
-proporção do algoritmo ACO no conjunto de ilhas.
-
-O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo ACO.
-
-Exemplo de execução:
-```md
-./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
-```
-***
-
-### `-G`
-> PROP
-
-proporção do algoritmo GA no conjunto de ilhas.
-
-O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo GA. 
-
-Exemplo de execução:
-```md
-./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
-```
-***
 
 
-### `-D` 
-> PROP
 
-proporção do algoritmo DE (Differential Evolution) no conjunto de ilhas. 
 
-O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo DE. 
 
-Exemplo de execução:
-```md 
-./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
-```
-***
+
 
 ### `-P`   
 >ACO
