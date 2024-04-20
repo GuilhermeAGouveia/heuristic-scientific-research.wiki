@@ -25,6 +25,10 @@ Exemplo de execução:
 ./evol -A 1,2,3,4,2 -K 2 -k 3
 ```
 
+
+***
+
+
 Determinar o número de cada algoritmo - escolhaProporcional (N):
 > Coloca-se primeiro a proporção de cada algoritmo e depois o número de ilhas.
 
