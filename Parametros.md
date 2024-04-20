@@ -24,5 +24,7 @@ Número de Épocas (K):
 Número de Migrações (k):
 > Quantidade de indivíduos a serem migrados.
 
+Nome ():
+> Definição
 
 * 
