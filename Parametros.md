@@ -32,7 +32,9 @@ Exemplo de execução:
 
 Este algoritmo de ilha seleciona os algoritmos que irão compor o conjunto de ilha com base na proporção de cada um, que é passada por parâmetro. Os parâmetros são:
 
-##### Exemplo: -N 10
+##### Exemplo: 
+
+-N 10
 
 Conjunto de algoritmos que irão compor o conjunto de ilhas.
 
