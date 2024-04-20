@@ -25,14 +25,35 @@ Exemplo de execução:
 ./evol -A 1,2,3,4,2 -K 2 -k 3
 ```
 
+***
+
+### `-N`
+> DIR | PROP
+
+Este algoritmo de ilha seleciona os algoritmos que irão compor o conjunto de ilha com base na proporção de cada um, que é passada por parâmetro. Os parâmetros são:
+
+##### Exemplo: -N 10
+
+Conjunto de algoritmos que irão compor o conjunto de ilhas.
+
+##### Ordem:
+
+* -Q: proporção do PSO
+* -G: proporção do GA
+* -D: proporção do DE
+* -O: proporção do ACO
+* -L: proporção do CLONALG
+
+O tamanho do conjunto de ilhas é passado por parâmetro com a flag -N.
+
+Exemplo de execução: 
+
+```md
+./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
+```
 
 ***
 
-Determinar o número de cada algoritmo - escolhaDireta (A):
-> Cada valor representa a quantidade de um algoritmo.
-
-Determinar o número de cada algoritmo - escolhaProporcional (N):
-> Coloca-se primeiro a proporção de cada algoritmo e depois o número de ilhas.
 
 Identificador das Funções (f):
 > Existem 15 funções que são escolhidas/definidas por esse parâmetro.
