@@ -40,11 +40,11 @@ Conjunto de algoritmos que irão compor o conjunto de ilhas.
 
 ##### Ordem:
 
-* -Q: proporção do PSO
-* -G: proporção do GA
-* -D: proporção do DE
-* -O: proporção do ACO
-* -L: proporção do CLONALG
+* -Q - PSO
+* -G - GA
+* -D - DE
+* -O - ACO
+* -L - CLONALG
 
 O tamanho do conjunto de ilhas é passado por parâmetro com a flag -N.
 
