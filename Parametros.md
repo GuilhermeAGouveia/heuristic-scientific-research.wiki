@@ -8,9 +8,9 @@ Conjunto de algoritmos que irão compor o conjunto de ilhas.
 
 ##### Exemplo: 
 
--A 1,2,3,4,2:
+-A 1,2,3,4,2: <Número de ilhas pra cada algoritmo, seguindo a posição da ordem abaixo>
 
-Cada valor representa a quantidade de ilhas para cada algoritmo
+Cada valor representa a quantidade de ilhas para cada algoritmo.
 
 ##### Ordem:
 * 0 - PSO
@@ -34,17 +34,17 @@ Este algoritmo de ilha seleciona os algoritmos que irão compor o conjunto de il
 
 ##### Exemplo: 
 
--N 10
+-N <Número de ilhas 'positivo'>
 
 Conjunto de algoritmos que irão compor o conjunto de ilhas.
 
 ##### Ordem:
 
-* -Q - PSO
-* -G - GA
-* -D - DE
-* -O - ACO
-* -L - CLONALG
+* -Q - proporção do PSO
+* -G - proporção do GA
+* -D - proporção do DE
+* -O - proporção do ACO
+* -L - proporção do CLONALG
 
 O tamanho do conjunto de ilhas é passado por parâmetro com a flag -N.
 
@@ -56,9 +56,26 @@ Exemplo de execução:
 
 ***
 
+### `-f`
+> ACO | DE | CLONAL | GA | PSO
 
-Identificador das Funções (f):
-> Existem 15 funções que são escolhidas/definidas por esse parâmetro.
+Existem 15 funções que são escolhidas/definidas por esse parâmetro.
+
+![image](https://github.com/GuilhermeAGouveia/heuristic-scientific-research/assets/87735654/5ff4aef9-3ba1-4a72-905b-98e67d33f0e3)
+
+##### Exemplo: 
+
+-f <Número da função de teste de (1 a 15)>
+
+Conjunto de funções que podem ser escolhidas para a execução.
+
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -f 7
+```
+
+***
 
 Tempo Limite (t):
 > Tempo de execução do algoritmo. Definimos quanto tempo queremos que o algoritmo fique executando.
