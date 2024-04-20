@@ -30,7 +30,7 @@ Exemplo de execução:
 ### `-N`
 > DIR | PROP
 
-Este algoritmo de ilha seleciona os algoritmos que irão compor o conjunto de ilha com base na proporção de cada um, que é passada por parâmetro. Os parâmetros são:
+Este algoritmo de ilha seleciona os algoritmos que irão compor o conjunto de ilha com base na proporção de cada um, que é passada por parâmetro.
 
 ##### Exemplo: 
 
@@ -39,6 +39,8 @@ Este algoritmo de ilha seleciona os algoritmos que irão compor o conjunto de il
 Conjunto de algoritmos que irão compor o conjunto de ilhas.
 
 ##### Ordem:
+
+Os parâmetros são:
 
 * -Q - proporção do PSO
 * -G - proporção do GA
@@ -59,15 +61,13 @@ Exemplo de execução:
 ### `-f`
 > ACO | DE | CLONAL | GA | PSO
 
-Existem 15 funções que são escolhidas/definidas por esse parâmetro.
+Existem 15 funções que são escolhidas/definidas por esse parâmetro. Conjunto de funções que podem ser escolhidas para a execução:
 
 ![image](https://github.com/GuilhermeAGouveia/heuristic-scientific-research/assets/87735654/5ff4aef9-3ba1-4a72-905b-98e67d33f0e3)
 
 ##### Exemplo: 
 
 -f <Número da função de teste de (1 a 15)>
-
-Conjunto de funções que podem ser escolhidas para a execução.
 
 Exemplo de execução: 
 
@@ -77,26 +77,153 @@ Exemplo de execução:
 
 ***
 
-Tempo Limite (t):
-> Tempo de execução do algoritmo. Definimos quanto tempo queremos que o algoritmo fique executando.
+### `-t`
+> ACO | DE | CLONAL | GA | PSO
 
-Tamanho da Ilha (i):
-> Define o número de ilhas (população) nos algoritmos que utilizam 'escolhaDireta' e 'escolhaProporcional'.
+Tempo limite de execução do algoritmo.
 
-Tamanho da população (p):
-> Define um tamanho para a população entre (30 e 10000) nos 5 algoritmos.
+##### Exemplo: 
 
-Dimensão (d): 
-> Número de cromossomos de cada indivíduo, ele utiliza esses cromossomos como domínio para gerar o fitness. 
+-t <Tempo máximo de cada execução>
 
-Domínio da função "min" (l):
-> Define um número de domínio aleatório da função até o MIN (-100).
+Definimos quanto tempo (s) queremos que o algoritmo fique executando.
 
-Domínio da função "max" (u):
-> Define um número de domínio aleatório da função até o MAX (100).
+Exemplo de execução: 
 
-Número de gerações por época (g):
-> Define um número de gerações da população tentando melhorar o min ou max (global) da sua solução.
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -t 3600
+```
+
+***
+
+### `-i`
+> DIR | PROP
+
+Define o número de ilhas (população) nos algoritmos.
+
+##### Exemplo: 
+
+-i <Número de ilhas>
+
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -i 500
+```
+
+***
+
+### `-p`
+> ACO | DE | CLONAL | GA | PSO
+
+Define um tamanho para a população entre (30 e 10000).
+
+##### Exemplo: 
+
+-p <Número de indivíduos dentro de uma população>
+
+Exemplo de execução: 
+
+```md
+./evol -p 1000 -g 25 -K 1 -k 5
+```
+
+***
+
+### `-d`
+> ACO | DE | CLONAL | GA | PSO
+
+Define um tamanho para a dimensão, sendo 10 ou 30.
+
+##### Exemplo: 
+
+-d <Tamanho da dimensão>
+
+A dimensão representa o número de cromossomos de cada indivíduo, ou seja, ele utiliza esses cromossomos como domínio para gerar o fitness. 
+
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -d 30
+```
+
+***
+
+### `-l`
+> ACO | DE | CLONAL | GA | PSO
+
+Limite inferior do domínio da função.
+
+##### Exemplo: 
+
+-l <Tamanho mínimo desejado do domínio da função>
+
+Deve ser usado em conjunto com o "-u" que define o valor máximo de domínio de uma função.
+ 
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -l -89 -u 26
+```
+
+***
+
+### `-u`
+> ACO | DE | CLONAL | GA | PSO
+
+Limite superior do domínio da função.
+
+##### Exemplo: 
+
+-u <Tamanho máximo desejado do domínio da função>
+
+Deve ser usado em conjunto com o "-l" que define o valor mínimo de domínio de uma função.
+ 
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -l -100 -u 85
+```
+
+***
+
+### `-g`
+> ACO | DE | CLONAL | GA | PSO
+
+Define um número de gerações por época da população.
+
+##### Exemplo: 
+
+-g <Número de gerações por época>
+
+Usado para estabelecer limites de gerações em cada época para tentar encontrar um MIN ou MAX (Global) da sua solução.
+ 
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -g 25
+```
+
+***
+
+### `-s`
+> ACO | DE | CLONAL | GA | PSO
+
+Define um número de gerações por época da população.
+
+##### Exemplo: 
+
+-g <Número de gerações por época>
+
+Usado para estabelecer limites de gerações em cada época para tentar encontrar um MIN ou MAX (Global) da sua solução.
+ 
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -g 25
+```
+
+***
 
 Semente (s):
 > Não funciona momento, os algoritmos vão definir uma semente própria.
