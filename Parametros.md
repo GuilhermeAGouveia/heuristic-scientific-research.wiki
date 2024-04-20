@@ -246,7 +246,7 @@ Taxa de evaporação dos feromônios no algoritmo Ant Colony Optimization (ACO).
 Esta taxa determina a rapidez com que os feromônios deixam de influenciar a seleção de caminhos pelas formigas. Um valor baixo indica uma evaporação lenta, enquanto um valor alto indica uma evaporação rápida dos feromônios.
 
 
-######    Exemplo:
+###### Exemplo:
 -e <Valor da taxa de evaporação [0,1] >
 
 Exemplo de execução:
