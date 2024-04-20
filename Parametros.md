@@ -65,6 +65,9 @@ proporção do algoritmo PSO (Particle Swarm Optimization) no conjunto de ilhas.
 
 O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo PSO.
 
+##### Exemplo: 
+-Q <num_pso> 
+
 Exemplo de execução:
 ```md
 ./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
@@ -78,6 +81,9 @@ Exemplo de execução:
 proporção do algoritmo GA no conjunto de ilhas.
 
 O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo GA. 
+
+##### Exemplo: 
+-G <num_genetico> 
 
 Exemplo de execução:
 ```md
@@ -93,6 +99,9 @@ proporção do algoritmo DE (Differential Evolution) no conjunto de ilhas.
 
 O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo DE. 
 
+##### Exemplo: 
+-D <num_diferencial> 
+
 Exemplo de execução:
 ```md 
 ./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
@@ -107,6 +116,9 @@ proporção do algoritmo ACO no conjunto de ilhas.
 
 O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo ACO.
 
+##### Exemplo: 
+-O <num_aco> 
+
 Exemplo de execução:
 ```md
 ./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
@@ -120,6 +132,9 @@ Exemplo de execução:
 proporção do algoritmo CLONALG no conjunto de ilhas.
 
 O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo CLONALG.
+
+##### Exemplo: 
+-L <num_clonal> 
 
 Exemplo de execução:
 ```md
