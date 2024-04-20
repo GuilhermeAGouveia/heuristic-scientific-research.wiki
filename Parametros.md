@@ -206,27 +206,11 @@ Exemplo de execução:
 
 ***
 
-### `-s`
-> ACO | DE | CLONAL | GA | PSO
+Frequência de mutação (m):
+> Chance de ocorrer a mutação em cada indivíduo de uma população, este valor deve definido entre 0 e 100.
 
-Define um número de gerações por época da população.
-
-##### Exemplo: 
-
--g <Número de gerações por época>
-
-Usado para estabelecer limites de gerações em cada época para tentar encontrar um MIN ou MAX (Global) da sua solução.
- 
-Exemplo de execução: 
-
-```md
-./evol -p 100 -g 25 -K 1 -k 5 -g 25
-```
-
-***
-
-Semente (s):
-> Não funciona momento, os algoritmos vão definir uma semente própria.
+Frequência de cruzamento (c):
+> Chance de ocorrer a cruzamento entre 2 indivíduos, a lógica de cruzamentos depende de cada algoritmo.
 
 Número de Épocas (K):
 > Indica o intervalo entre migrações.
@@ -234,5 +218,24 @@ Número de Épocas (K):
 Número de Migrações (k):
 > Quantidade de indivíduos a serem migrados.
 
+Chance de migração (M):
+> Define a chance de escolher o algoritmo de migração 'random_random_migrate'.
+
+![image](https://github.com/GuilhermeAGouveia/heuristic-scientific-research/assets/87735654/c929890a-f374-40d2-8156-f2e12247c03c)
+
+Fator de perturbação (F):
+> Induz no grau de mutação que os cromossomos originais estarão sujeitos. Ele varia no intervalo [0, 2].
+
+Semente (s):
+> Não funciona momento, os algoritmos vão definir uma semente própria.
+
+Fator de aprendizagem cognitiva (v):
+> Representa a tendência da partícula em se mover em direção à sua própria melhor posição anterior.
+
+Fator de aprendizagem social (z):
+> Responsável por controlar a influência do 'gbestj' na atualização da velocidade.
+
+Clones (C):
+> Quantidade de indivíduos clones gerados a partir de um original.
 
 * 
