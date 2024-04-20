@@ -61,14 +61,16 @@ Exemplo de execução:
 ### `-Q`
 > PROP
 
-proporção do algoritmo PSO (Particle Swarm Optimization) no conjunto de ilhas.
+Define a proporção do algoritmo PSO (Particle Swarm Optimization) no conjunto de ilhas.
 
 O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo PSO.
 
 ##### Exemplo: 
+
 -Q <num_pso> 
 
 Exemplo de execução:
+
 ```md
 ./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
 ```
@@ -78,14 +80,16 @@ Exemplo de execução:
 ### `-G`
 > PROP
 
-proporção do algoritmo GA no conjunto de ilhas.
+Define a proporção do algoritmo GA no conjunto de ilhas.
 
 O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo GA. 
 
 ##### Exemplo: 
+
 -G <num_genetico> 
 
 Exemplo de execução:
+
 ```md
 ./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
 ```
@@ -95,14 +99,16 @@ Exemplo de execução:
 ### `-D` 
 > PROP
 
-proporção do algoritmo DE (Differential Evolution) no conjunto de ilhas. 
+Define a proporção do algoritmo DE (Differential Evolution) no conjunto de ilhas. 
 
 O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo DE. 
 
 ##### Exemplo: 
+
 -D <num_diferencial> 
 
 Exemplo de execução:
+
 ```md 
 ./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
 ```
@@ -112,14 +118,16 @@ Exemplo de execução:
 ### `-O`
 > PROP
 
-proporção do algoritmo ACO no conjunto de ilhas.
+Define a proporção do algoritmo ACO no conjunto de ilhas.
 
 O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo ACO.
 
 ##### Exemplo: 
+
 -O <num_aco> 
 
 Exemplo de execução:
+
 ```md
 ./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
 ```
@@ -127,22 +135,23 @@ Exemplo de execução:
 ***
 
 ### `-L`
->PROP
+> PROP
 
-proporção do algoritmo CLONALG no conjunto de ilhas.
+Define a proporção do algoritmo CLONALG no conjunto de ilhas.
 
 O valor fornecido representa a porcentagem do total de ilhas que serão atribuídas ao algoritmo CLONALG.
 
 ##### Exemplo: 
+
 -L <num_clonal> 
 
 Exemplo de execução:
+
 ```md
 ./evol -N 10 -Q 30 -G 0 -D 68 -O 0 -L 49 -K 2
 ```
 
 ***
-
 
 ### `-f`
 > ACO | DE | CLONAL | GA | PSO
@@ -292,22 +301,119 @@ Exemplo de execução:
 
 ***
 
-Frequência de mutação (m):
-> Chance de ocorrer a mutação em cada indivíduo de uma população, este valor deve definido entre 0 e 100.
+### `-m`
+> DE | CLONAL | GA
 
-Frequência de cruzamento (c):
-> Chance de ocorrer a cruzamento entre 2 indivíduos, a lógica de cruzamentos depende de cada algoritmo.
+Chance de ocorrer a mutação em cada indivíduo de uma população.
 
-Número de Épocas (K):
-> Indica o intervalo entre migrações.
+##### Exemplo: 
 
-Número de Migrações (k):
-> Quantidade de indivíduos a serem migrados.
+-m <Porcentagem de ocorrer mutação>
 
-Chance de migração (M):
-> Define a chance de escolher o algoritmo de migração 'random_random_migrate'.
+Este valor deve ser definido entre 0 e 100.
+ 
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -m 28
+```
+
+***
+
+### `-c`
+> GA
+
+Chance de ocorrer a cruzamento entre 2 indivíduos.
+
+##### Exemplo: 
+
+-c <Porcentagem de ocorrer o cruzamento>
+
+Essa lógica de cruzamentos depende de cada algoritmo.
+ 
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -c 55
+```
+
+***
+
+### `-k`
+> DIR | PROP
+
+Quantidade de indivíduos a serem migrados.
+
+##### Exemplo: 
+
+-k <Número de indivíduos>
+ 
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -k 130
+```
+
+***
+
+### `-K`
+> DIR | PROP
+
+Indica o intervalo entre migrações.
+
+##### Exemplo: 
+
+-K <Número de intervalos>
+ 
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -k 15
+```
+
+***
+
+### `-M`
+> DIR | PROP
+
+Define a chance de escolher o algoritmo de migração.
+
+##### Exemplo: 
+
+-M <Chance de escolher esse algoritmo>
+
+Isso no algoritmo 'random_random_migrate':
 
 ![image](https://github.com/GuilhermeAGouveia/heuristic-scientific-research/assets/87735654/c929890a-f374-40d2-8156-f2e12247c03c)
+ 
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -M 45
+```
+
+***
+
+### `-F`
+> DIR | PROP
+
+Define a chance de escolher o algoritmo de migração.
+
+##### Exemplo: 
+
+-M <Chance de escolher esse algoritmo>
+
+Isso no algoritmo 'random_random_migrate':
+
+![image](https://github.com/GuilhermeAGouveia/heuristic-scientific-research/assets/87735654/c929890a-f374-40d2-8156-f2e12247c03c)
+ 
+Exemplo de execução: 
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -M 45
+```
+
+***
 
 Fator de perturbação (F):
 > Induz no grau de mutação que os cromossomos originais estarão sujeitos. Ele varia no intervalo [0, 2].
