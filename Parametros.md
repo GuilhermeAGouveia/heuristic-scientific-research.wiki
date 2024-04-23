@@ -395,40 +395,73 @@ Exemplo de execução:
 ***
 
 ### `-F`
-> DIR | PROP
+> DE
 
-Define a chance de escolher o algoritmo de migração.
+Define o valor do parâmetro de escala diferencial (F) usado no algoritmo Differential Evolution.
+Ele varia no intervalo [0, 2], induzindo no grau de mutação que os cromossomos originais estarão sujeitos.
 
-##### Exemplo: 
+##### Exemplo:
+-F < Valor de F >
 
--M <Chance de escolher esse algoritmo>
-
-Isso no algoritmo 'random_random_migrate':
-
-![image](https://github.com/GuilhermeAGouveia/heuristic-scientific-research/assets/87735654/c929890a-f374-40d2-8156-f2e12247c03c)
- 
-Exemplo de execução: 
+Exemplo de execução:
 
 ```md
-./evol -p 100 -g 25 -K 1 -k 5 -M 45
+./evol -s 1 -m 5 -F 0.82787
 ```
-
 ***
 
-Fator de perturbação (F):
-> Induz no grau de mutação que os cromossomos originais estarão sujeitos. Ele varia no intervalo [0, 2].
+
 
 Semente (s):
 > Não funciona momento, os algoritmos vão definir uma semente própria.
 
-Fator de aprendizagem cognitiva (v):
-> Representa a tendência da partícula em se mover em direção à sua própria melhor posição anterior.
 
-Fator de aprendizagem social (z):
-> Responsável por controlar a influência do 'gbestj' na atualização da velocidade.
+### `-v`
+> PSO
 
-Clones (C):
-> Quantidade de indivíduos clones gerados a partir de um original.
+Controla a constante de aceleração cognitiva (c1) no algoritmo PSO (Optimização por Enxame de Partículas). Esta constante afeta a influência do melhor local encontrado pela própria partícula durante a busca.
+
+##### Exemplo:
+-v <valor da constante de aceleração cognitiva>
+
+Exemplo de execução:
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -v 0.61845
+```
+
+***
+
+### `-z`
+> PSO
+
+Este parâmetro é aplicado no algoritmo Particle Swarm Optimization (PSO) para controlar a influência da melhor posição global (gbest) no ajuste da velocidade das partículas.
+
+##### Exemplo:
+-z <valor do parâmetro c2>
+
+Exemplo de execução:
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -z 0.74494
+```
+***
+
+### `-C`
+> CLONALG
+
+Define o número de clones que serão gerados para cada indivíduo na população principal.
+
+##### Exemplo:
+-C <Número de clones por indivíduo>
+
+Exemplo de execução:
+
+```md
+./evol -p 100 -g 25 -K 1 -k 5 -C 72
+```
+Isso instruirá o algoritmo Clonalg a gerar 72 clones para cada indivíduo na população principal.
+***
 
 ### `-e`
 > ACO
