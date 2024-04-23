@@ -498,23 +498,18 @@ Exemplo de execução:
 
 ***
 
-
-
-
-
-
-
-
-
-
-
-
-
 ### `-P`   
->ACO
+> ACO
 
 Probabilidade de explorar novas soluções durante a geração de candidatos.
 
 Valor padrão: 0.25, sendo para 0 (nenhuma exploração) e 1 (ignora a trilha de feromônio).
 
-* 
+##### Exemplo:
+-P <valor de exploração>
+
+Exemplo de execução:
+```
+./evol -P 0.25
+```
+***
